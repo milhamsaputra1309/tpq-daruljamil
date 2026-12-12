@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard TPQ Darul Jamil</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2>TPQ DARUL JAMIL</h2>
+            <p class="subtitle">Administrasi Santri</p>
+
+            <nav>
+                <a href="#" class="active" onclick="pilihMenu(event, 'Dashboard')">🏠 Dashboard</a>
+
+                <a href="#" onclick="pilihMenu(event, 'Data Santri')">👨‍🎓 Data Santri</a>
+
+                <a href="#" onclick="pilihMenu(event, 'Data Kelas')">📚 Data Kelas</a>
+
+                <a href="#" onclick="pilihMenu(event, 'Absensi')">📋 Absensi</a>
+
+                <a href="#" onclick="pilihMenu(event, 'Pembayaran SPP')">💰 Pembayaran SPP</a>
+
+                <a href="#" onclick="pilihMenu(event, 'Laporan')">📊 Laporan</a>
+
+                <a href="#" onclick="pilihMenu(event, 'Pengaturan')">⚙️ Pengaturan</a>
+            </nav>
+
+        </aside>
+
+        <!-- KONTEN UTAMA -->
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1 id="judul">Dashboard</h1>
+                    <p>Selamat datang di Administrasi TPQ Darul Jamil.</p>
+                </div>
+
+                <div class="admin">
+                    Admin TPQ
+                </div>
+            </header>
+
+            <!-- KARTU STATISTIK -->
+            <section class="cards">
+
+                <div class="card">
+                    <h3>Jumlah Santri</h3>
+                    <h2>120</h2>
+                    <p>Total santri terdaftar</p>
+                </div>
+
+                <div class="card">
+                    <h3>Jumlah Kelas</h3>
+                    <h2>3</h2>
+                    <p>Tingkat pembelajaran</p>
+                </div>
+
+                <div class="card">
+                    <h3>Absensi Hari Ini</h3>
+                    <h2>0</h2>
+                    <p>Data kehadiran</p>
+                </div>
+
+                <div class="card">
+                    <h3>Pembayaran SPP</h3>
+                    <h2>0</h2>
+                    <p>Transaksi bulan ini</p>
+                </div>
+
+            </section>
+
+            <!-- INFORMASI -->
+            <section class="content-box">
+
+                <h2>Informasi TPQ Darul Jamil</h2>
+
+                <p>
+                    Selamat menggunakan Sistem Administrasi
+                    Santri TPQ Darul Jamil.
+                </p>
+
+                <p>
+                    Sistem ini dibuat untuk membantu pengelolaan
+                    data santri, kelas, absensi, dan pembayaran SPP.
+                </p>
+
+            </section>
+
+            <footer>
+                © 2026 TPQ Darul Jamil
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
